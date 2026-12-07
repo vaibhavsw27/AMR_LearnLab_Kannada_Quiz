@@ -1,0 +1,3 @@
+# Only needed for the on-device Kannada speech model (server.py). The app itself has no dependencies.
+faster-whisper>=1.1
+numpy
